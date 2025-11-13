@@ -1,0 +1,18 @@
+# create file
+cat > .gitignore <<'EOF'
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+dist/
+build/
+*.egg-info/
+*.DS_Store
+.ipynb_checkpoints/
+EOF
